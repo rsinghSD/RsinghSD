@@ -14,9 +14,9 @@
 
 - ⚡ Fun fact **I switched from Windows to MacOS!**
 
-- 👨‍💻 All of my projects are available at **my GitHub**
+- 👨‍💻 All of my projects are available at **my GitHub**, check my portfolio **[here](https://www.singhtechsupport.nl/me.html)**!
 
-- 📝 I regularly write articles on **[https://www.singhtechsupport.nl/blog.html](https://www.singhtechsupport.nl/blog.html)**
+- 📝 I regularly write articles on **[my blog](https://www.singhtechsupport.nl/blog.html)**
 
 - 📄 Know about my experiences **[My Linkedin Profile](https://www.linkedin.com/in/ramandeepsingh-sd/overlay/1790936238761/single-media-viewer/?profileId=ACoAAFMVJPQBAljA_RzDWdreKFdt4ncl9RIgrTw)**
 
